@@ -1,0 +1,17 @@
+[
+  {
+    "user": "admin",
+    "pass": "Admin@123",
+    "role": "superadmin"
+  },
+  {
+    "user": "officer1",
+    "pass": "Officer@123",
+    "role": "health_officer"
+  },
+  {
+    "user": "engineer",
+    "pass": "Eng@123",
+    "role": "water_engineer"
+  }
+]
